@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:22:06.166Z",
+  "generatedAt": "2026-11-29T22:27:33.581Z",
   "market": "India (NSE)",
   "symbolLabels": {
     "SILVERBEES.NS": "Silver ETF (Nippon Silver BeES)",
@@ -52,7 +52,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-11-28T22:22:06.528Z",
+          "time": "2026-11-29T22:27:33.872Z",
           "from": 2376.2,
           "to": 2572.5,
           "changePct": 8.26
@@ -85,7 +85,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-11-28T22:22:06.705Z",
+          "time": "2026-11-29T22:27:34.005Z",
           "from": 1098,
           "to": 1151.3,
           "changePct": 4.85
@@ -105,7 +105,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-11-28T22:22:06.781Z",
+          "time": "2026-11-29T22:27:34.085Z",
           "from": 1640,
           "to": 1593.4,
           "changePct": -2.84
@@ -125,7 +125,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-11-28T22:22:06.850Z",
+          "time": "2026-11-29T22:27:34.152Z",
           "from": 2052.5,
           "to": 2117.2,
           "changePct": 3.15
@@ -158,7 +158,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-11-28T22:22:07.029Z",
+          "time": "2026-11-29T22:27:34.282Z",
           "from": 1165.1,
           "to": 1123.9,
           "changePct": -3.54
@@ -178,7 +178,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-11-28T22:22:07.093Z",
+          "time": "2026-11-29T22:27:34.349Z",
           "from": 2161.7,
           "to": 2067.9,
           "changePct": -4.34
@@ -198,7 +198,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-11-28T22:22:07.164Z",
+          "time": "2026-11-29T22:27:34.417Z",
           "from": 515.8,
           "to": 500,
           "changePct": -3.06
