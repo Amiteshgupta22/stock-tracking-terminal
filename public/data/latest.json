@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:47:31.601Z",
+  "generatedAt": "2026-12-09T01:38:44.254Z",
   "market": "India (NSE)",
   "symbolLabels": {
     "SILVERBEES.NS": "Silver ETF (Nippon Silver BeES)",
@@ -18,18 +18,18 @@
     "SILVERBEES.NS": {
       "label": "Silver ETF (Nippon Silver BeES)",
       "quote": {
-        "current": 149.59,
+        "current": 149.6,
         "previousClose": 144.64,
-        "dayChangePct": 3.42
+        "dayChangePct": 3.43
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-08T04:47:31.825Z",
+          "time": "2026-12-09T01:38:44.486Z",
           "from": 144.64,
-          "to": 149.59,
-          "changePct": 3.42
+          "to": 149.6,
+          "changePct": 3.43
         }
       ],
       "dataSource": "yahoo"
@@ -37,9 +37,9 @@
     "RELIANCE.NS": {
       "label": "Reliance Industries",
       "quote": {
-        "current": 1335.4,
+        "current": 1327.1,
         "previousClose": 1349.1,
-        "dayChangePct": -1.02
+        "dayChangePct": -1.63
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
@@ -49,18 +49,18 @@
     "TCS.NS": {
       "label": "Tata Consultancy Services",
       "quote": {
-        "current": 2654.2,
+        "current": 2667.1,
         "previousClose": 2522.3,
-        "dayChangePct": 5.23
+        "dayChangePct": 5.74
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-08T04:47:32.124Z",
+          "time": "2026-12-09T01:38:44.750Z",
           "from": 2522.3,
-          "to": 2654.2,
-          "changePct": 5.23
+          "to": 2667.1,
+          "changePct": 5.74
         }
       ],
       "dataSource": "yahoo"
@@ -68,9 +68,9 @@
     "HDFCBANK.NS": {
       "label": "HDFC Bank",
       "quote": {
-        "current": 875.3,
+        "current": 870.9,
         "previousClose": 858.15,
-        "dayChangePct": 2
+        "dayChangePct": 1.49
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
@@ -80,18 +80,18 @@
     "INFY.NS": {
       "label": "Infosys",
       "quote": {
-        "current": 1230.5,
+        "current": 1228.9,
         "previousClose": 1156,
-        "dayChangePct": 6.44
+        "dayChangePct": 6.31
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-08T04:47:32.357Z",
+          "time": "2026-12-09T01:38:44.964Z",
           "from": 1156,
-          "to": 1230.5,
-          "changePct": 6.44
+          "to": 1228.9,
+          "changePct": 6.31
         }
       ],
       "dataSource": "yahoo"
@@ -99,9 +99,9 @@
     "ICICIBANK.NS": {
       "label": "ICICI Bank",
       "quote": {
-        "current": 1676.8,
+        "current": 1666.5,
         "previousClose": 1650,
-        "dayChangePct": 1.62
+        "dayChangePct": 1
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
@@ -111,18 +111,18 @@
     "HINDUNILVR.NS": {
       "label": "Hindustan Unilever",
       "quote": {
-        "current": 2257,
+        "current": 2253.3,
         "previousClose": 2150.3,
-        "dayChangePct": 4.96
+        "dayChangePct": 4.79
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-08T04:47:32.540Z",
+          "time": "2026-12-09T01:38:45.231Z",
           "from": 2150.3,
-          "to": 2257,
-          "changePct": 4.96
+          "to": 2253.3,
+          "changePct": 4.79
         }
       ],
       "dataSource": "yahoo"
@@ -130,9 +130,9 @@
     "ITC.NS": {
       "label": "ITC",
       "quote": {
-        "current": 304.9,
+        "current": 301.8,
         "previousClose": 303.5,
-        "dayChangePct": 0.46
+        "dayChangePct": -0.56
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
@@ -142,9 +142,9 @@
     "SBIN.NS": {
       "label": "State Bank of India",
       "quote": {
-        "current": 1134.7,
+        "current": 1123,
         "previousClose": 1133.5,
-        "dayChangePct": 0.11
+        "dayChangePct": -0.93
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
@@ -154,9 +154,9 @@
     "BHARTIARTL.NS": {
       "label": "Bharti Airtel",
       "quote": {
-        "current": 2051.1,
+        "current": 2033.8,
         "previousClose": 2050,
-        "dayChangePct": 0.05
+        "dayChangePct": -0.79
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
@@ -166,9 +166,9 @@
     "KOTAKBANK.NS": {
       "label": "Kotak Mahindra Bank",
       "quote": {
-        "current": 524.65,
+        "current": 518.8,
         "previousClose": 519.35,
-        "dayChangePct": 1.02
+        "dayChangePct": -0.11
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
