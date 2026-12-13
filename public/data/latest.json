@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:00:23.177Z",
+  "generatedAt": "2026-12-13T06:13:02.683Z",
   "market": "India (NSE)",
   "symbolLabels": {
     "SILVERBEES.NS": "Silver ETF (Nippon Silver BeES)",
@@ -26,7 +26,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-12T08:00:23.322Z",
+          "time": "2026-12-13T06:13:02.784Z",
           "from": 150.47,
           "to": 144.66,
           "changePct": -3.86
@@ -45,7 +45,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-12T08:00:23.401Z",
+          "time": "2026-12-13T06:13:02.862Z",
           "from": 1339,
           "to": 1284.7,
           "changePct": -4.06
