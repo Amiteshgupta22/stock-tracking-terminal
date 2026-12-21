@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:46:25.488Z",
+  "generatedAt": "2026-12-21T22:49:57.274Z",
   "market": "India (NSE)",
   "symbolLabels": {
     "SILVERBEES.NS": "Silver ETF (Nippon Silver BeES)",
@@ -18,9 +18,9 @@
     "SILVERBEES.NS": {
       "label": "Silver ETF (Nippon Silver BeES)",
       "quote": {
-        "current": 140.5,
-        "previousClose": 141.52,
-        "dayChangePct": -0.72
+        "current": 140.89,
+        "previousClose": 140.61,
+        "dayChangePct": 0.2
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
@@ -31,18 +31,18 @@
     "RELIANCE.NS": {
       "label": "Reliance Industries",
       "quote": {
-        "current": 1246,
-        "previousClose": 1283.7,
-        "dayChangePct": -2.94
+        "current": 1235.5,
+        "previousClose": 1271,
+        "dayChangePct": -2.79
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-20T19:46:25.875Z",
-          "from": 1283.7,
-          "to": 1246,
-          "changePct": -2.94
+          "time": "2026-12-21T22:49:57.507Z",
+          "from": 1271,
+          "to": 1235.5,
+          "changePct": -2.79
         }
       ],
       "dataSource": "yahoo",
@@ -51,18 +51,18 @@
     "TCS.NS": {
       "label": "Tata Consultancy Services",
       "quote": {
-        "current": 2540,
-        "previousClose": 2614.5,
-        "dayChangePct": -2.85
+        "current": 2513.7,
+        "previousClose": 2630,
+        "dayChangePct": -4.42
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-20T19:46:25.960Z",
-          "from": 2614.5,
-          "to": 2540,
-          "changePct": -2.85
+          "time": "2026-12-21T22:49:57.609Z",
+          "from": 2630,
+          "to": 2513.7,
+          "changePct": -4.42
         }
       ],
       "dataSource": "yahoo",
@@ -71,9 +71,9 @@
     "HDFCBANK.NS": {
       "label": "HDFC Bank",
       "quote": {
-        "current": 876.45,
-        "previousClose": 875,
-        "dayChangePct": 0.17
+        "current": 868.45,
+        "previousClose": 874.2,
+        "dayChangePct": -0.66
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
@@ -84,18 +84,18 @@
     "INFY.NS": {
       "label": "Infosys",
       "quote": {
-        "current": 1098.9,
-        "previousClose": 1189.2,
-        "dayChangePct": -7.59
+        "current": 1115,
+        "previousClose": 1164.1,
+        "dayChangePct": -4.22
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-20T19:46:26.217Z",
-          "from": 1189.2,
-          "to": 1098.9,
-          "changePct": -7.59
+          "time": "2026-12-21T22:49:57.755Z",
+          "from": 1164.1,
+          "to": 1115,
+          "changePct": -4.22
         }
       ],
       "dataSource": "yahoo",
@@ -104,18 +104,18 @@
     "ICICIBANK.NS": {
       "label": "ICICI Bank",
       "quote": {
-        "current": 1636.3,
-        "previousClose": 1678.4,
-        "dayChangePct": -2.51
+        "current": 1624.4,
+        "previousClose": 1667.5,
+        "dayChangePct": -2.58
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-20T19:46:26.306Z",
-          "from": 1678.4,
-          "to": 1636.3,
-          "changePct": -2.51
+          "time": "2026-12-21T22:49:57.832Z",
+          "from": 1667.5,
+          "to": 1624.4,
+          "changePct": -2.58
         }
       ],
       "dataSource": "yahoo",
@@ -124,9 +124,9 @@
     "HINDUNILVR.NS": {
       "label": "Hindustan Unilever",
       "quote": {
-        "current": 2177.6,
-        "previousClose": 2184.8,
-        "dayChangePct": -0.33
+        "current": 2175.3,
+        "previousClose": 2180,
+        "dayChangePct": -0.22
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
@@ -137,9 +137,9 @@
     "ITC.NS": {
       "label": "ITC",
       "quote": {
-        "current": 305,
-        "previousClose": 300.6,
-        "dayChangePct": 1.46
+        "current": 301,
+        "previousClose": 299.1,
+        "dayChangePct": 0.64
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
@@ -150,22 +150,29 @@
     "SBIN.NS": {
       "label": "State Bank of India",
       "quote": {
-        "current": 1112,
-        "previousClose": 1127.1,
-        "dayChangePct": -1.34
+        "current": 1083,
+        "previousClose": 1119.4,
+        "dayChangePct": -3.25
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
-      "alertsToday": [],
+      "alertsToday": [
+        {
+          "time": "2026-12-21T22:49:58.057Z",
+          "from": 1119.4,
+          "to": 1083,
+          "changePct": -3.25
+        }
+      ],
       "dataSource": "yahoo",
-      "endOfDay": "Gemini EOD analysis unavailable (likely quota/rate limit).\n- Day recap: 0 news events, 0 sudden move alerts.\n- Long-term implication: infer from repeated themes in headlines.\n- Risk factors: macro news, earnings guidance, regulation, liquidity.\n- Confidence: low (fallback mode).\n- Technical note: Gemini failed: 404"
+      "endOfDay": "Gemini EOD analysis unavailable (likely quota/rate limit).\n- Day recap: 0 news events, 1 sudden move alerts.\n- Long-term implication: infer from repeated themes in headlines.\n- Risk factors: macro news, earnings guidance, regulation, liquidity.\n- Confidence: low (fallback mode).\n- Technical note: Gemini failed: 404"
     },
     "BHARTIARTL.NS": {
       "label": "Bharti Airtel",
       "quote": {
-        "current": 2002.4,
-        "previousClose": 2016.3,
-        "dayChangePct": -0.69
+        "current": 2016.9,
+        "previousClose": 2021.2,
+        "dayChangePct": -0.21
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
@@ -176,9 +183,9 @@
     "KOTAKBANK.NS": {
       "label": "Kotak Mahindra Bank",
       "quote": {
-        "current": 520.85,
-        "previousClose": 522.4,
-        "dayChangePct": -0.3
+        "current": 522,
+        "previousClose": 516.2,
+        "dayChangePct": 1.12
       },
       "newHeadlines": [],
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
