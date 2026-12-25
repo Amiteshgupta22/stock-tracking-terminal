@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:00:12.551Z",
+  "generatedAt": "2026-12-25T21:05:30.900Z",
   "market": "India (NSE)",
   "symbolLabels": {
     "SILVERBEES.NS": "Silver ETF (Nippon Silver BeES)",
@@ -26,7 +26,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-24T21:00:12.792Z",
+          "time": "2026-12-25T21:05:31.161Z",
           "from": 137.11,
           "to": 141.05,
           "changePct": 2.87
@@ -59,7 +59,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-24T21:00:13.082Z",
+          "time": "2026-12-25T21:05:31.468Z",
           "from": 2540,
           "to": 2474.9,
           "changePct": -2.56
@@ -118,7 +118,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-24T21:00:13.509Z",
+          "time": "2026-12-25T21:05:32.026Z",
           "from": 2177.6,
           "to": 2125,
           "changePct": -2.42
@@ -138,7 +138,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-24T21:00:13.634Z",
+          "time": "2026-12-25T21:05:32.176Z",
           "from": 305,
           "to": 296.5,
           "changePct": -2.79
@@ -171,7 +171,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-24T21:00:13.892Z",
+          "time": "2026-12-25T21:05:32.411Z",
           "from": 2002.4,
           "to": 1940,
           "changePct": -3.12
@@ -191,7 +191,7 @@
       "summary": "Price via Yahoo Finance. NSE news needs Finnhub premium; tracking price + daily move.",
       "alertsToday": [
         {
-          "time": "2026-12-24T21:00:14.074Z",
+          "time": "2026-12-25T21:05:32.568Z",
           "from": 520.85,
           "to": 510,
           "changePct": -2.08
